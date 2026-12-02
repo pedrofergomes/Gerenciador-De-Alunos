@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerenciador de Alunos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      padding-top: 50px;
+    }
+    .container {
+      background: #fff;
+      padding: 24px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 450px;
+    }
+    h1 { font-size: 1.4rem; margin-bottom: 16px; text-align: center; }
+    .controles { display: flex; gap: 8px; margin-bottom: 12px; }
+    input { flex: 1; padding: 8px; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 8px 12px; border: none; border-radius: 4px; cursor: pointer; background: #2563eb; color: #fff; }
+    button.secundario { background: #4b5563; }
+    button.perigo { background: #dc2626; }
+    ul { list-style: none; padding: 0; margin-top: 16px; }
+    li { padding: 8px; border-bottom: 1px solid #eee; }
+    .mensagem { margin-top: 10px; font-size: 0.9rem; color: #16a34a; min-height: 20px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Gerenciador de Alunos</h1>
+    <div class="controles">
+      <input type="text" id="nomeAluno" placeholder="Nome do aluno">
+      <button id="btnAdicionar">Adicionar</button>
+    </div>
+    <div class="controles">
+      <button class="secundario" id="btnInverter">Inverter Ordem</button>
+      <button class="perigo" id="btnRemoverUltimo">Remover Último</button>
+    </div>
+    <p class="mensagem" id="feedback"></p>
+    <ul id="listaAlunos"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
